@@ -1,0 +1,5 @@
+# Choose the CuPy package matching your CUDA version.
+# For CUDA 12.x:
+cupy-cuda12x>=13.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
